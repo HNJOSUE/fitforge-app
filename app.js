@@ -129,7 +129,7 @@ async function fetchExerciseMedia(x){
 }
 function exerciseDemo(x){
  const m=exerciseMediaCache[x.id];
- if(!m||(!m.video&&!m.images.length))return '<div class="real-demo loading-demo" id="exerciseMedia"><div class="media-loading"><span class="media-spinner"></span><b>Buscando una demostración del movimiento…</b><small>Referencia visual con fuente y atribución</small></div></div>';
+ if(!m)return '<div class="real-demo loading-demo" id="exerciseMedia"><div class="media-loading"><span class="media-spinner"></span><b>Buscando una demostración del movimiento…</b><small>Referencia visual con fuente y atribución</small></div></div>';if(!m.video&&!m.images.length)return '<div class="real-demo loading-demo" id="exerciseMedia"><div class="media-loading"><b>No encontramos una foto o video para este ejercicio.</b><small>Usa las indicaciones técnicas de abajo y evita improvisar la postura.</small><a href="https://wger.de" target="_blank" rel="noopener">Consultar biblioteca de ejercicios ↗</a></div></div>';
  const credit='<small class="media-credit">Referencia: wger'+(m.author?' · '+esc(m.author):'')+(m.license?' · '+esc(m.license):'')+' · <a href="'+esc(m.source)+'" target="_blank" rel="noopener">ver fuente</a></small>';
  let visual='';
  if(m.video)visual='<video class="real-exercise-video" src="'+esc(m.video)+'" poster="'+esc(m.images[0]?.url||'')+'" autoplay muted loop playsinline controls preload="metadata"></video><span class="media-pill">DEMOSTRACIÓN EN VIDEO</span>';
