@@ -1,5 +1,0 @@
-@import "tailwindcss";
-@theme{--color-ink:#000;--color-graphite:#17191c;--color-lime:#c6ff1a;--color-mist:#a2a8b0}
-body{background:#000;color:#fff;font-family:"Barlow",sans-serif}
-h1,h2{font-family:"Barlow Condensed",sans-serif;font-style:italic}
-:focus-visible{outline:2px solid #c6ff1a;outline-offset:3px}
