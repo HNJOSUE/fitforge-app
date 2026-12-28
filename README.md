@@ -40,3 +40,7 @@ Es un sitio estático. En Vercel selecciona el preset **Other**, deja vacío el 
 - Descanso automático de 90 segundos, con pausa y opción de saltarlo.
 - Ilustraciones SVG animadas originales por familia de movimiento (empuje, sentadilla, bisagra, tracción, core y tren superior), junto con instrucciones y equipo según Casa/Gimnasio.
 - Las ilustraciones son guías visuales esquemáticas; no son videos reales ni sustituyen la demostración de un entrenador.
+
+## Referencias visuales de ejercicios
+
+El reproductor consulta el catálogo público de ejercicios de wger para intentar mostrar videos e imágenes fotográficas reales, junto con instrucciones y créditos cuando están disponibles. La app prioriza imágenes marcadas como estilo Photo y videos publicados por la fuente; no inventa una demostración cuando no encuentra material fotográfico. Las referencias requieren conexión a internet. Consulta la fuente y la licencia indicadas para cada ejercicio antes de reutilizar o redistribuir el material. Más información: https://wger.de y https://wger.de/api/v2/exerciseinfo/.
