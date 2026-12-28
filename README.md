@@ -32,3 +32,11 @@ El calendario es una plantilla orientativa, no un diagnóstico ni una medición 
 ## Publicación
 
 Es un sitio estático. En Vercel selecciona el preset **Other**, deja vacío el comando de build y usa `.` como directorio de salida. Se necesita HTTPS para instalar la PWA.
+
+## Modo Entrenador Guiado
+
+- Reproductor de fuerza ejercicio por ejercicio, con avance y retroceso.
+- Seguimiento de series completadas, repeticiones, carga y RPE.
+- Descanso automático de 90 segundos, con pausa y opción de saltarlo.
+- Ilustraciones SVG animadas originales por familia de movimiento (empuje, sentadilla, bisagra, tracción, core y tren superior), junto con instrucciones y equipo según Casa/Gimnasio.
+- Las ilustraciones son guías visuales esquemáticas; no son videos reales ni sustituyen la demostración de un entrenador.
