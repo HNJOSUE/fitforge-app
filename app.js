@@ -121,9 +121,9 @@ async function fetchExerciseMedia(x){
   const id=hit?.data?.id||hit?.id;if(!id)throw Error("not found");
   const dres=await fetch("https://wger.de/api/v2/exerciseinfo/"+id+"/?format=json");
   if(!dres.ok)throw Error("detail");
-  const d=await dres.json(),images=(d.images||[]).map(v=>({url:mediaUrl(v.image),author:v.author||"",license:v.license?.full_name||v.license?.name||""})).filter(v=>v.url);
+  const d=await dres.json(),images=(d.images||[]).map(v=>({url:mediaUrl(v.image),style:v.style,author:v.author||"",license:v.license?.full_name||v.license?.name||""})).filter(v=>v.url);
   const vids=(d.videos||[]).map(v=>({url:mediaUrl(v.video),author:v.author||"",license:v.license?.full_name||v.license?.name||""})).filter(v=>v.url);
-  exerciseMediaCache[x.id]={images:images.slice(0,3),video:vids[0]?.url||"",author:vids[0]?.author||images[0]?.author||"",license:vids[0]?.license||images[0]?.license||"",source:"https://wger.de/exercise/"+id+"/view-base"};
+  const photo=images.filter(v=>String(v.style)==="4");exerciseMediaCache[x.id]={images:photo.slice(0,3),video:vids[0]?.url||"",author:vids[0]?.author||photo[0]?.author||"",license:vids[0]?.license||photo[0]?.license||"",source:"https://wger.de/exercise/"+id+"/view-base"};
  }catch(e){exerciseMediaCache[x.id]={...empty,failed:true}}
  return exerciseMediaCache[x.id]
 }
